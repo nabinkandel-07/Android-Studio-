@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333722373181",
+    "project_id": "dream-travels-project",
+    "storage_bucket": "dream-travels-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333722373181:android:0f8574ea979a3d29302e54",
+        "android_client_info": {
+          "package_name": "com.example.dreamtravelsproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-yrAksiz5q6MPZOxmojzAcYHOY5P56B0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

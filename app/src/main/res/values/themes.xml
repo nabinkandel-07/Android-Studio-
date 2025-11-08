@@ -1,0 +1,27 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.DreamTravelsProject" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple</item> <item name="colorOnPrimary">@color/black</item>
+    </style>
+
+    <style name="Theme.DreamTravelsProject" parent="Base.Theme.DreamTravelsProject" />
+    <style name="roundedCorner">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+
+    </style>
+
+    <style name="roundedFullCorner">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+
+    </style>
+
+    <style name="CornerImageView5dp">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">5dp</item>
+
+    </style>
+
+
+</resources>
